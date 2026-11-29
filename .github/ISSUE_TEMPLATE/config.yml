@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question or share a tip
+    url: https://github.com/aksamitsah/CloudMount-Releases/discussions
+    about: How-to questions, setups, and ideas to talk through with others.
+  - name: Account, trial, coupons or billing
+    url: mailto:support@cloudmount.dreamcoder.tech
+    about: Private questions go to support by email, not to a public issue.
+  - name: FAQ and help
+    url: https://cloudmount.dreamcoder.tech/support
+    about: Answers to the most common questions.

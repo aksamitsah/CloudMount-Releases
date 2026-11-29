@@ -1,0 +1,16 @@
+name: Suggest an idea
+description: A feature or improvement you'd like in CloudMount.
+labels: ["idea"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like?
+      placeholder: "Support for OneDrive…"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does it matter to you?
+      description: What you're trying to do today, and what gets in the way.

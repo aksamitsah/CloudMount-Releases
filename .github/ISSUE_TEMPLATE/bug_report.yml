@@ -1,0 +1,59 @@
+name: Report a problem
+description: Something in CloudMount doesn't work as it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping make CloudMount better. Please don't post passwords, server addresses or anything private —
+        for account or billing questions, email support@cloudmount.dreamcoder.tech instead.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+      placeholder: "I opened a 2 GB video on my Google Drive and Finder froze for a minute…"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Add an SFTP drive
+        2. Mount it
+        3. Copy a folder with 1,000 files into it
+  - type: dropdown
+    id: storage
+    attributes:
+      label: Which drive type?
+      multiple: true
+      options:
+        - SFTP server
+        - Google Drive
+        - Dropbox
+        - Encrypted vault
+        - Not about a drive (sign-in, updates, settings…)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: CloudMount version
+      description: CloudMount › Settings › About (for example 0.6.2 (8)).
+      placeholder: "0.6.2 (8)"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      description:  › About This Mac.
+      placeholder: "macOS 27.2"
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or anything else
+      description: Drag screenshots here. Blur email addresses and server names.
